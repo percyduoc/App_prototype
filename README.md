@@ -1,10 +1,10 @@
-# Apk 
+# Proyecto en flutter Apk 
 
 
-Un nuevo projecto de java el cual sera un prototipo desarollado para el equipo de luis y nicolas 
+Projecto de java el cual es un prototipo de la app homeservices-mvp. La cual sera la encargada de llevar la informacion para poder conectar con el usuario y el tecnico 
 
 
 
-Este punto es el inicio de la aplicacion flutter 
+Este punto es el inicio de la aplicacion flutter.
 
 
